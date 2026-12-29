@@ -21,7 +21,7 @@ INSERT INTO "public"."location_tags" ("id","label","type_id") VALUES
     (gen_random_uuid(), 'Local Art Fairs & Gallery Districts', '5a716a6d-cf61-4d8a-a7be-b347c4287216'),
     (gen_random_uuid(), 'Performing Arts Venues', '5a716a6d-cf61-4d8a-a7be-b347c4287216'),
     (gen_random_uuid(), 'Queer Craft Zine & Comic Creators', '5a716a6d-cf61-4d8a-a7be-b347c4287216'),
-    (()gen_random_uuid, 'Queer Film & Independent Cinemas', '5a716a6d-cf61-4d8a-a7be-b347c4287216'),
+    (gen_random_uuid(), 'Queer Film & Independent Cinemas', '5a716a6d-cf61-4d8a-a7be-b347c4287216'),
     (gen_random_uuid(), 'Queer Literary Spaces & Poetry Venues', '5a716a6d-cf61-4d8a-a7be-b347c4287216'),
     (gen_random_uuid(), 'Queer Playwrights Actors & Ensembles', '5a716a6d-cf61-4d8a-a7be-b347c4287216'),
     (gen_random_uuid(), 'Musicians, Dancers & Visual Artists & Performers', '5a716a6d-cf61-4d8a-a7be-b347c4287216'),
@@ -244,14 +244,14 @@ INSERT INTO "public"."location_tags" ("id","label","type_id") VALUES
 ON CONFLICT (type_id, label) DO NOTHING;
 
 INSERT INTO "public"."location_types" ("id", "created_at", "name", "category") VALUES
-    (gen_random_uuid(), now(), 'Community & Advocacy', 'resource'),
-    (gen_random_uuid(), now(), 'Health & Wellness', 'resource'),
-    (gen_random_uuid(), now(), 'Crisis & Safety Support', 'resource'),
-    (gen_random_uuid(), now(), 'Faith & Spirituality', 'resource'),
-    (gen_random_uuid(), now(), 'Legal & Rights Support', 'resource'),
-    (gen_random_uuid(), now(), 'Education & Learning', 'resource'),
-    (gen_random_uuid(), now(), 'Social Connection & Community Groups', 'resource'),
-    (gen_random_uuid(), now(), 'Practical Help & Services', 'resource')
+    ('5c670acc-bc95-41ca-93d7-e8e444ea8cbb', now(), 'Community & Advocacy', 'resource'),
+    ('57691c07-ed39-4341-b291-eab27ba2d4da', now(), 'Health & Wellness', 'resource'),
+    ('0df019d3-12d3-45b9-971b-f0839b0a4abf', now(), 'Crisis & Safety Support', 'resource'),
+    ('4b7c2104-9e63-405e-b336-ba53d79e96c1', now(), 'Faith & Spirituality', 'resource'),
+    ('ad43b1eb-fe5c-4dcc-8360-0d800a832a50', now(), 'Legal & Rights Support', 'resource'),
+    ('513a6caf-22ed-4ccd-944e-e0717e3fb51b', now(), 'Education & Learning', 'resource'),
+    ('29bf13b3-9c1c-4553-9b4e-a950955e25ac', now(), 'Social Connection & Community Groups', 'resource'),
+    ('67ab25a0-e838-43a7-9575-d4c995ee4dec', now(), 'Practical Help & Services', 'resource')
 ON CONFLICT (name, category) DO NOTHING;
 
 INSERT INTO "public"."location_tags" ("id","label","type_id") VALUES
